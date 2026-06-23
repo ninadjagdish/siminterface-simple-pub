@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/ninadjagdish/siminterface-simple-pub/main/scenario.schema.json",
+  "title": "Simulation Scenario",
+  "description": "A scenario file for parameter overrides, initial conditions, and run settings.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "description", "params", "initial_condition", "run"],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "params": {
+      "type": "object"
+    },
+    "initial_condition": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object"
+        }
+      ]
+    },
+    "run": {
+      "type": "object"
+    }
+  }
+}

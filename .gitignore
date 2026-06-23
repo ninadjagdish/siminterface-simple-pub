@@ -1,0 +1,66 @@
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local tool caches created by run_model.py/PySD/matplotlib
+.cache/
+.matplotlib-cache/
+
+# Generated simulation artifacts
+outputs/
+comparisons/
+
+# Local planning notes
+basic intelligence layer plan.md
+intelligence layer improvements.md
+
+# User-provided model and scenario files
+models/*.xmile
+models/*.mdl
+models/*.csv
+models/*.xlsx
+models/*.xls
+scenarios/*.json
+
+# Generated PySD translations/snapshots
+model_snapshot.py
+models/*.py
+
+# Local logs and scratch files
+*.log
+logs/
+*.tmp
+*.bak
+
+# Notebook/editor runtime leftovers
+.ipynb_checkpoints/
+
+# Local agent/app state
+.codex/
+.agents/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example

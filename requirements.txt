@@ -1,0 +1,3 @@
+pysd
+pandas
+matplotlib
